@@ -48,6 +48,22 @@ Usage
     });
     document.getElementById('qrcode').appendChild(canvas);
 
+There are three versions of `qrcanvas` in its NPM package:
+
+- `qrcanvas/dist/qrcanvas.js`
+
+  The full version runs on browsers. This is the default and recommended version for browsers.
+
+- `qrcanvas/dist/qrcanvas.slim.js`
+
+  The slim version runs on browsers. This version is smaller than the full version and has no effects such as `liquid`.
+
+- `qrcanvas/dist/qrcanvas.node.js`
+
+  The node version runs in Node.js. This version requires a node-canvas_ to be installed.
+
+.. _node-canvas: https://github.com/Automattic/node-canvas
+
 Browser Compatibility
 ---------------------
 .. list-table::
