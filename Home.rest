@@ -64,6 +64,14 @@ There are three versions of `qrcanvas` in its NPM package:
 
 .. _node-canvas: https://github.com/Automattic/node-canvas
 
+Use with frameworks:
+
+- Vue.js 2: qrcanvas-vue_
+- React.js: qrcanvas-react_
+
+.. _qrcanvas-vue: https://github.com/gera2ld/qrcanvas-vue
+.. _qrcanvas-react: https://github.com/gera2ld/qrcanvas-react
+
 Browser Compatibility
 ---------------------
 .. list-table::
