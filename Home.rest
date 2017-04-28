@@ -10,10 +10,8 @@
    :alt: Downloads
 
 - Demo_
-- 中文文档_
 
 .. _Demo: https://gera2ld.github.io/qrcanvas/
-.. _中文文档: https://gerald.top/code/qrcanvas
 
 This is a QRCode generator written in pure javascript.
 
