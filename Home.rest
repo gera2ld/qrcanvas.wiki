@@ -52,9 +52,9 @@ There are three versions of `qrcanvas` in its NPM package:
 
   The full version runs on browsers. This is the default and recommended version for browsers.
 
-- `qrcanvas/dist/qrcanvas.slim.js`
+- `qrcanvas/dist/qrcanvas.common.js`
 
-  The slim version runs on browsers. This version is smaller than the full version and has no effects such as `liquid`.
+  Common JS version, default for build tools like Webpack.
 
 - `qrcanvas/dist/qrcanvas.node.js`
 
@@ -106,11 +106,11 @@ Documentation
        - String
        - ''
        - The data to be encoded in the QRCode, text will be encoded in UTF-8.
-     * - `cellSize` [#size]_
+     * - `cellSize`
        - Number
        - 2
        - The pixel width or height of a cell. Default value is used only if neither `cellSize` nor `size` is provided.
-     * - `size` [#size]_
+     * - `size`
        - Number
        - None
        - The pixel width or height of the entire image, ignored if *cellSize* is assigned.
@@ -165,21 +165,19 @@ Documentation
 
            `effect.value` is a ratio between 0 and 1.
 
-         - `effect.key = 'image'`
+         - `effect.key = 'spot'`
 
-           `effect.value` is a ratio between 0 and 1. `options.background` will be shown as the background image.
-     * - `reuseCanvas`
+           `effect.value` is a ratio between 0 and 1. Very little dots are painted with data, giving the background a stronger appeal.
+     * - `canvas`
        - Canvas
        - None
-       - The final image will be painted to `reuseCanvas` if provided.
+       - The final image will be painted to `canvas` if provided.
      * - `noAlpha`
        - Boolean
        - true
        - Whether alpha channel should be removed.
 
   **Return** a canvas.
-
-.. [#size] It is highly recommended to use :code:`cellSize` instead of :code:`size` because when :code:`size` is assigned and the calculated :code:`cellSize` is not an integer, the final image may be stretched and thus blurred.
 
 .. [#color] Both :code:`foreground` and :code:`background` can be an image (Image or Canvas), a string of CSS color, or an array of objects with attributes below:
 
