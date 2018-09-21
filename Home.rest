@@ -141,41 +141,29 @@ Documentation
 
          if text:
 
-         - `text`: The text to be drawn as logo.
-         - `color`: Logo text color, default as `black`.
-         - `fontStyle`: Logo text style, e.g. `italic bold`.
-         - `fontFamily`: Logo text font face, default as `Cursive`.
-
-         common attributes:
-
-         - `clearEdges`: A number to decide the level to clear the cells broken by the image, default as `0`.
-         - `margin`: The pixel gap between the image and the QRCode cells around it, default as `2`.
-         - `size`: A float stands for the ratio of logo size to the QRCode size, default as `.15`, which is recommended.
+         - `text`: the text to be drawn as logo.
+         - `options`: change style of text.
 
      * - `effect`
        - Object
        - {}
        -
 
-         - `effect.key = 'round'`
+         - `effect.type = 'round'`
 
            `effect.value` is a ratio between 0 and 1.
 
-         - `effect.key = 'liquid'`
+         - `effect.type = 'fusion'`
 
            `effect.value` is a ratio between 0 and 1.
 
-         - `effect.key = 'spot'`
+         - `effect.type = 'spot'`
 
            `effect.value` is a ratio between 0 and 1. Very little dots are painted with data, giving the background a stronger appeal.
      * - `canvas`
        - Canvas
        - None
        - The final image will be painted to `canvas` if provided.
-     * - `noAlpha`
-       - Boolean
-       - true
-       - Whether alpha channel should be removed.
 
   **Return** a canvas.
 
