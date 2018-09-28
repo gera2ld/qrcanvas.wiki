@@ -38,7 +38,7 @@ Usage
 .. code-block:: javascript
 
     // JavaScript
-    import qrcanvas from 'qrcanvas';
+    import { qrcanvas } from 'qrcanvas';
 
     // Generate QRCode
     const canvas = qrcanvas({
@@ -48,15 +48,15 @@ Usage
 
 There are three versions of `qrcanvas` in its NPM package:
 
-- `qrcanvas/dist/qrcanvas.js`
+- `qrcanvas/lib/qrcanvas.js`
 
   The full version runs on browsers. This is the default and recommended version for browsers.
 
-- `qrcanvas/dist/qrcanvas.common.js`
+- `qrcanvas/lib/qrcanvas.common.js`
 
   Common JS version, default for build tools like Webpack.
 
-- `qrcanvas/dist/qrcanvas.node.js`
+- `qrcanvas/lib/qrcanvas.node.js`
 
   The node version runs in Node.js. This version requires a node-canvas_ to be installed.
 
@@ -113,7 +113,7 @@ Documentation
      * - `size`
        - Number
        - None
-       - The pixel width or height of the entire image, ignored if *cellSize* is assigned.
+       - The pixel width or height of the entire image, ignored if *cellSize* is specified.
      * - `typeNumber`
        - Number [1..40]
        - Auto
