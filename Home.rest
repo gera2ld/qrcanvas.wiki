@@ -58,9 +58,10 @@ There are three versions of `qrcanvas` in its NPM package:
 
 - `qrcanvas/lib/qrcanvas.node.js`
 
-  The node version runs in Node.js. This version requires a node-canvas_ to be installed.
+  The node version runs in Node.js. This version requires `canvas@2`__ to be installed.
 
-.. _node-canvas: https://github.com/Automattic/node-canvas
+.. _canvas: https://github.com/Automattic/node-canvas
+__ canvas_
 
 Use with frameworks:
 
