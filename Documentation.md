@@ -1,0 +1,1 @@
+Moved to <https://gera2ld.github.io/qrcanvas/docs/>
